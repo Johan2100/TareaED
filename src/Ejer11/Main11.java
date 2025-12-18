@@ -79,6 +79,7 @@ do {
         }
         default -> {
             System.err.println("Error operación no válida");
+             System.out.println("Cambio al proyecto");
         }
 
 
